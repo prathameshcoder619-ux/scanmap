@@ -1,0 +1,6 @@
+{
+  "name": "NetSweep",
+  "description": "Mobile network scanner, port inspector, and nearby Wi-Fi diagnostics tool.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
